@@ -1,4 +1,7 @@
 {
-  "notified": {},
-  "last_log_hour": "2026-12-06T18"
+  "notified": {
+    "Untersee (Steckborn)|2026-12-09T07:00": "2026-12-07T00:34",
+    "Zuerichsee (Staefa)|2026-12-09T19:00": "2026-12-07T00:34"
+  },
+  "last_log_hour": "2026-12-07T00"
 }
