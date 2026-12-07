@@ -6241,3 +6241,11 @@ time_local,spot,wind_ms,gust_ms,dir_deg,sector,beaufort,p_msl_hpa,surface_p_hpa,
 2026-12-07T00:00,Silvaplana,1.2,1.4,20,NNO,1,1034.2,829.8,-1.2,0,0.0,-3.6,Nordlage (dp -4 hPa)
 2026-12-07T00:00,Zuerichsee (Staefa),1.6,3.1,342,NNW,2,1040.0,988.9,0.2,100,0.0,-3.6,Nordlage (dp -4 hPa)
 2026-12-07T00:00,Zuerichsee (Nuolen),0.9,1.4,306,NW,1,1039.8,988.8,0.7,100,0.0,-3.6,Gradient NW
+2026-12-07T05:00,Greifensee,1.8,3.2,13,NNO,2,1040.6,985.6,-0.8,100,0.0,-4.9,Nordlage (dp -5 hPa)
+2026-12-07T05:00,Untersee (Steckborn),0.7,1.7,16,NNO,1,1041.4,978.3,-2.8,100,0.0,-4.9,Nordlage (dp -5 hPa)
+2026-12-07T05:00,Urnersee (Flueelen),0.4,1.0,135,SO,1,1039.3,984.6,-0.1,58,0.0,-4.9,Gradient SO
+2026-12-07T05:00,Urnersee (Sisikon),1.6,3.3,322,NW,2,1039.7,985.2,1.1,100,0.0,-4.9,Nordlage (dp -5 hPa)
+2026-12-07T05:00,Walensee (Tiefenwinkel),0.7,2.0,262,W,1,1039.5,986.7,-0.2,98,0.0,-4.9,Gradient W
+2026-12-07T05:00,Silvaplana,1.2,2.0,66,ONO,1,1034.1,828.7,-2.7,0,0.0,-4.9,"Bise (NO, Hochdruck)"
+2026-12-07T05:00,Zuerichsee (Staefa),2.2,3.9,344,NNW,2,1040.4,989.2,-0.2,100,0.0,-4.9,Nordlage (dp -5 hPa)
+2026-12-07T05:00,Zuerichsee (Nuolen),1.7,3.1,320,NW,2,1040.3,989.3,0.5,100,0.0,-4.9,Nordlage (dp -5 hPa)
