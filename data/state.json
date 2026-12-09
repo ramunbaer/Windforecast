@@ -11,7 +11,15 @@
     "Untersee (Steckborn)|2026-12-09T13:00": "2026-12-08T18:03",
     "Untersee (Steckborn)|2026-12-10T11:00": "2026-12-08T18:03",
     "Silvaplana|2026-12-10T07:00": "2026-12-08T18:03",
-    "Zuerichsee (Staefa)|2026-12-10T12:00": "2026-12-08T18:03"
+    "Zuerichsee (Staefa)|2026-12-10T12:00": "2026-12-08T18:03",
+    "Greifensee|2026-12-11T07:00": "2026-12-09T03:40",
+    "Untersee (Steckborn)|2026-12-09T10:00": "2026-12-09T03:40",
+    "Untersee (Steckborn)|2026-12-11T07:00": "2026-12-09T03:40",
+    "Silvaplana|2026-12-09T17:00": "2026-12-09T03:40",
+    "Zuerichsee (Staefa)|2026-12-10T13:00": "2026-12-09T03:40",
+    "Zuerichsee (Staefa)|2026-12-11T07:00": "2026-12-09T03:40",
+    "Zuerichsee (Nuolen)|2026-12-10T14:00": "2026-12-09T03:40",
+    "Zuerichsee (Nuolen)|2026-12-11T07:00": "2026-12-09T03:40"
   },
-  "last_log_hour": "2026-12-08T18"
+  "last_log_hour": "2026-12-09T03"
 }
