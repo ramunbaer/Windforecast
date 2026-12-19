@@ -22,7 +22,11 @@
     "Urnersee (Flueelen)|2026-12-19T10:00": "2026-12-18T06:56",
     "Greifensee|2026-12-21T11:00": "2026-12-19T02:06",
     "Untersee (Steckborn)|2026-12-21T07:00": "2026-12-19T02:06",
-    "Zuerichsee (Staefa)|2026-12-21T11:00": "2026-12-19T02:06"
+    "Zuerichsee (Staefa)|2026-12-21T11:00": "2026-12-19T02:06",
+    "Greifensee|2026-12-21T14:00": "2026-12-19T07:18",
+    "Untersee (Steckborn)|2026-12-21T11:00": "2026-12-19T07:18",
+    "Urnersee (Flueelen)|2026-12-19T12:00": "2026-12-19T07:18",
+    "Zuerichsee (Staefa)|2026-12-21T13:00": "2026-12-19T07:18"
   },
-  "last_log_hour": "2026-12-19T02"
+  "last_log_hour": "2026-12-19T07"
 }
