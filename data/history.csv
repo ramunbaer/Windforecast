@@ -6449,3 +6449,11 @@ time_local,spot,wind_ms,gust_ms,dir_deg,sector,beaufort,p_msl_hpa,surface_p_hpa,
 2026-12-18T22:00,Silvaplana,7.2,11.0,237,WSW,4,1009.0,809.9,-0.7,75,0.0,5.9,Gradient WSW
 2026-12-18T22:00,Zuerichsee (Staefa),1.5,3.4,48,NO,1,1006.2,957.6,5.1,70,0.0,5.9,Gradient NO
 2026-12-18T22:00,Zuerichsee (Nuolen),1.5,2.1,169,S,2,1005.9,957.5,5.9,55,0.0,5.9,Suedfoehn (dp +6 hPa)
+2026-12-19T02:00,Greifensee,0.4,1.9,146,SO,1,1005.2,952.6,1.7,55,0.0,4.6,Suedfoehn (dp +5 hPa)
+2026-12-19T02:00,Untersee (Steckborn),0.4,0.6,326,NW,1,1004.7,944.9,2.5,51,0.0,4.6,Gradient NW
+2026-12-19T02:00,Urnersee (Flueelen),1.6,2.7,68,ONO,2,1003.4,951.3,3.5,66,0.0,4.6,Gradient ONO
+2026-12-19T02:00,Urnersee (Sisikon),1.6,4.1,333,NNW,2,1003.9,952.4,6.8,78,0.0,4.6,Gradient NNW
+2026-12-19T02:00,Walensee (Tiefenwinkel),1.9,4.2,305,NW,2,1004.2,954.1,5.0,67,0.0,4.6,Gradient NW
+2026-12-19T02:00,Silvaplana,5.1,7.7,269,W,3,1007.4,808.6,-0.8,100,0.0,4.6,Gradient W
+2026-12-19T02:00,Zuerichsee (Staefa),1.4,2.4,56,NO,1,1004.6,956.0,4.7,78,0.0,4.6,Gradient NO
+2026-12-19T02:00,Zuerichsee (Nuolen),0.8,0.8,111,OSO,1,1004.4,955.9,5.3,80,0.0,4.6,Gradient OSO
