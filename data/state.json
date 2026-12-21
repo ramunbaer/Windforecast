@@ -1,8 +1,5 @@
 {
   "notified": {
-    "Urnersee (Flueelen)|2026-12-19T15:00": "2026-12-17T17:50",
-    "Urnersee (Sisikon)|2026-12-18T10:00": "2026-12-17T17:50",
-    "Urnersee (Sisikon)|2026-12-19T15:00": "2026-12-17T17:50",
     "Urnersee (Flueelen)|2026-12-19T14:00": "2026-12-18T01:39",
     "Walensee (Tiefenwinkel)|2026-12-18T11:00": "2026-12-18T01:39",
     "Silvaplana|2026-12-20T07:00": "2026-12-18T01:39",
@@ -23,5 +20,5 @@
     "Silvaplana|2026-12-20T19:00": "2026-12-20T19:55",
     "Untersee (Steckborn)|2026-12-23T13:00": "2026-12-21T02:21"
   },
-  "last_log_hour": "2026-12-21T08"
+  "last_log_hour": "2026-12-21T18"
 }
