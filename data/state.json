@@ -1,6 +1,5 @@
 {
   "notified": {
-    "Untersee (Steckborn)|2026-12-24T10:00": "2026-12-22T21:44",
     "Untersee (Steckborn)|2026-12-23T15:00": "2026-12-23T01:48",
     "Untersee (Steckborn)|2026-12-24T11:00": "2026-12-23T01:48",
     "Untersee (Steckborn)|2026-12-25T07:00": "2026-12-23T01:48",
@@ -38,7 +37,10 @@
     "Untersee (Steckborn)|2026-12-27T13:00": "2026-12-26T19:43",
     "Walensee (Tiefenwinkel)|2026-12-28T12:00": "2026-12-26T19:43",
     "Zuerichsee (Staefa)|2026-12-28T11:00": "2026-12-26T19:43",
-    "Zuerichsee (Nuolen)|2026-12-28T13:00": "2026-12-26T19:43"
+    "Zuerichsee (Nuolen)|2026-12-28T13:00": "2026-12-26T19:43",
+    "Untersee (Steckborn)|2026-12-28T09:00": "2026-12-26T23:28",
+    "Untersee (Steckborn)|2026-12-28T13:00": "2026-12-26T23:28",
+    "Silvaplana|2026-12-28T13:00": "2026-12-26T23:28"
   },
-  "last_log_hour": "2026-12-26T19"
+  "last_log_hour": "2026-12-26T23"
 }
