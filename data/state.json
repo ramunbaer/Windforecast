@@ -1,7 +1,5 @@
 {
   "notified": {
-    "Walensee (Tiefenwinkel)|2026-12-24T12:00": "2026-12-24T01:54",
-    "Silvaplana|2026-12-24T17:00": "2026-12-24T01:54",
     "Walensee (Tiefenwinkel)|2026-12-24T13:00": "2026-12-24T08:14",
     "Untersee (Steckborn)|2026-12-24T12:00": "2026-12-24T15:55",
     "Walensee (Tiefenwinkel)|2026-12-25T12:00": "2026-12-24T15:55",
@@ -40,7 +38,8 @@
     "Greifensee|2026-12-28T13:00": "2026-12-28T00:58",
     "Untersee (Steckborn)|2026-12-28T10:00": "2026-12-28T00:58",
     "Untersee (Steckborn)|2026-12-28T19:00": "2026-12-28T00:58",
-    "Silvaplana|2026-12-30T11:00": "2026-12-28T00:58"
+    "Silvaplana|2026-12-30T11:00": "2026-12-28T00:58",
+    "Silvaplana|2026-12-28T15:00": "2026-12-28T06:59"
   },
-  "last_log_hour": "2026-12-28T00"
+  "last_log_hour": "2026-12-28T06"
 }
