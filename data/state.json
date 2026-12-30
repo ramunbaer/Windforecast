@@ -1,8 +1,5 @@
 {
   "notified": {
-    "Greifensee|2026-12-28T12:00": "2026-12-26T14:48",
-    "Untersee (Steckborn)|2026-12-27T11:00": "2026-12-26T14:48",
-    "Zuerichsee (Staefa)|2026-12-28T12:00": "2026-12-26T14:48",
     "Untersee (Steckborn)|2026-12-27T13:00": "2026-12-26T19:43",
     "Walensee (Tiefenwinkel)|2026-12-28T12:00": "2026-12-26T19:43",
     "Zuerichsee (Staefa)|2026-12-28T11:00": "2026-12-26T19:43",
@@ -73,7 +70,12 @@
     "Walensee (Tiefenwinkel)|2027-01-01T14:00": "2026-12-30T10:57",
     "Silvaplana|2027-01-01T12:00": "2026-12-30T10:57",
     "Zuerichsee (Staefa)|2026-12-31T08:00": "2026-12-30T10:57",
-    "Zuerichsee (Staefa)|2027-01-01T16:00": "2026-12-30T10:57"
+    "Zuerichsee (Staefa)|2027-01-01T16:00": "2026-12-30T10:57",
+    "Untersee (Steckborn)|2027-01-01T19:00": "2026-12-30T18:35",
+    "Urnersee (Flueelen)|2026-12-31T12:00": "2026-12-30T18:35",
+    "Urnersee (Flueelen)|2027-01-01T14:00": "2026-12-30T18:35",
+    "Urnersee (Sisikon)|2027-01-01T14:00": "2026-12-30T18:35",
+    "Walensee (Tiefenwinkel)|2027-01-01T11:00": "2026-12-30T18:35"
   },
-  "last_log_hour": "2026-12-30T10"
+  "last_log_hour": "2026-12-30T18"
 }
