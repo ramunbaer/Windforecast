@@ -6889,3 +6889,11 @@ time_local,spot,wind_ms,gust_ms,dir_deg,sector,beaufort,p_msl_hpa,surface_p_hpa,
 2027-01-01T17:00,Silvaplana,9.8,15.5,221,SW,5,1003.3,802.9,-4.5,100,6.8,13.5,Suedfoehn (dp +14 hPa)
 2027-01-01T17:00,Zuerichsee (Staefa),7.0,11.6,204,SSW,4,989.6,942.3,8.1,100,3.5,13.5,Suedfoehn (dp +14 hPa)
 2027-01-01T17:00,Zuerichsee (Nuolen),8.0,15.1,195,SSW,5,989.0,941.8,8.4,100,3.8,13.5,Suedfoehn (dp +14 hPa)
+2027-01-01T23:00,Greifensee,10.2,19.3,238,WSW,5,993.9,942.7,6.6,100,0.0,7.4,Gradient WSW
+2027-01-01T23:00,Untersee (Steckborn),12.2,22.0,240,WSW,6,991.5,933.1,5.6,100,0.0,7.4,Gradient WSW
+2027-01-01T23:00,Urnersee (Flueelen),5.5,9.5,359,N,4,996.0,944.8,6.3,100,0.0,7.4,Gradient N
+2027-01-01T23:00,Urnersee (Sisikon),3.1,9.1,237,WSW,2,995.7,944.8,7.8,92,0.0,7.4,Gradient WSW
+2027-01-01T23:00,Walensee (Tiefenwinkel),7.0,14.2,291,WNW,4,994.0,944.7,7.1,100,0.0,7.4,Gradient WNW
+2027-01-01T23:00,Silvaplana,6.9,13.0,226,SW,4,999.3,799.9,-4.2,97,0.0,7.4,Gradient SW
+2027-01-01T23:00,Zuerichsee (Staefa),14.2,27.5,245,WSW,7,994.2,946.5,7.2,45,0.0,7.4,Gradient WSW
+2027-01-01T23:00,Zuerichsee (Nuolen),11.4,21.1,254,WSW,6,994.2,946.5,6.8,12,0.0,7.4,Gradient WSW
